@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tattoo Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="sections.css">
+     <link rel="stylesheet" href="styles-bg.css">
+
+  <link rel="stylesheet" href="responsive.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet" />
+
+    <!-- Include Swiper CSS in the <head> -->
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+
+
+
+</head>
+
+<body>
+    <nav>
+        <div class="nav__header">
+            <div class="nav__logo">
+                <div class="logo">Real <br>Ink</div>
+            </div>
+            <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+        <div class="nav__links" id="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Tattoos</a>
+            <a href="#">Products</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="nav__btns">
+            <button class="btn">Book Session</button>
+            <button class="btn">Sign Up</button>
+        </div>
+    </nav>    
+
+    <header> 
+        <div class="header__image"> 
+            <img src="assets\Tattoo logo.png" alt="">
+        </div>
+
+        <div class="header__content">
+            <h1>Welcome to Our Tattoo Studio</h1>
+            <div class="header__btn">
+                <button class="btn">Book a session</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTIONS AND STUFF -->
+
+    
+    <section class="section__container products__container" id="Products">
+            <h2 class="section__header">Our Products</h3>
+            <div class="products__grid">
+                <div class="product__item">
+                    <img src="assets\unused\pexels-cottonbro-5275528.jpg" alt="tattoo product">
+                    <a href="#" class="showcase">Showcase</a>
+                    <h4>Tattoos</h4>
+                    <p>Custom Tattoos For You To Pick</p>
+                </div>
+                <div class="product__item">
+                    <img src="assets\aftercare.png" alt="tattoo product">
+                    <a href="#" class="showcase">Showcase</a>
+                    <h4>AfterCare Kit</h4>
+                    <p>Aftercare for your needs</p>
+                </div>
+                <div class="product__item">
+                    <img src="assets\giftcard.png" alt="tattoo product">
+                    <a href="#" class="showcase">Showcase</a>
+                    <h4>Gift Certificates</h4>
+                    <p>Get discounts after multiple visits</p>
+                </div>
+                <div class="product__item">
+                    <img src="assets\piercing.png" alt="tattoo product">
+                    <a href="#" class="showcase">Showcase</a>
+                    <h4>Piercing Services</h4>
+                    <p>Multiple variety of piercings</p>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+    <section class="section__container artist__container" id="Artists">
+      <div class="artist__hero__image">
+        <img src="assets\artist-symbol.png" alt="artist_image">
+      </div>
+      <div class="artist__content">
+          <h2 class="section__header">Choose your artist</h2>
+          <p class="section__description">
+            Dive into the different categories of our talented artists. Each artist brings a unique style and expertise to the table, ensuring you find the perfect match for your tattoo vision.
+          </p>
+        </div>
+  <div class="artist__grid">
+
+    <div class="artist__card">
+      <h3 class="artist__name">Bang Bang (Keith McCurdy)</h3>
+      <div class="artist__image">
+        <img src="assets\BANG BANG artist.jpg" alt="Bang Bang Tattoo Artist">
+        <div class="artist__link">
+          <a href="#"><i class="ri-arrow-right-up-line"></i></a>
+        </div>
+      </div>
+      <h4>REALISM & CELEBRITY TATTOOS</h4>
+    </div>
+
+    <div class="artist__card">
+      <h3 class="artist__name">Dr. Woo</h3>
+      <div class="artist__image">
+        <img src="assets\dr woo.png" alt="Dr. Woo Tattoo Artist">
+        <div class="artist__link">
+          <a href="#"><i class="ri-arrow-right-up-line"></i></a>
+        </div>
+      </div>
+      <h4>FINE LINE & MINIMALISM</h4>
+    </div>
+
+    <div class="artist__card">
+      <h3 class="artist__name">Horiyoshi III</h3>
+      <div class="artist__image">
+        <img src="assets\horiyosh iii.png" alt="Horiyoshi III Tattoo Artist">
+        <div class="artist__link">
+          <a href="#"><i class="ri-arrow-right-up-line"></i></a>
+        </div>
+      </div>
+      <h4>TRADITIONAL JAPANESE</h4>
+    </div>
+
+    <div class="artist__card">
+      <h3 class="artist__name">Sasha Unisex</h3>
+      <div class="artist__image">
+        <img src="assets\sasha unisex.jpg" alt="Sasha Unisex Tattoo Artist">
+        <div class="artist__link">
+          <a href="#"><i class="ri-arrow-right-up-line"></i></a>
+        </div>
+      </div>
+      <h4>WATERCOLOR & ABSTRACT</h4>
+    </div>
+
+  </div>
+</section>
+
+
+       <section class="section__container client__container">
+  <div class="client__content">
+    <h2 class="section__header">What our clients say</h2>
+    <p class="section__description">
+      Real stories from real people—see how their tattoo experience turned into unforgettable memories.
+    </p>
+    <!-- Slider main container -->
+    <div class="swiper">
+      <!-- Additional required wrapper -->
+      <div class="swiper-wrapper">
+        <!-- Slides -->
+        <div class="swiper-slide">
+          <div class="client__card">
+            <img src="assets\testimony 1.jpg" alt="tattoo client" />
+            <div>
+              <p>
+                I was nervous for my first tattoo, but the artist made me feel so comfortable.
+                The detail and care they put into the design blew me away!
+              </p>
+              <div class="client__details">
+                  <h4>Alex Rivera</h4>
+                  <h5>First-Time Client</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="client__card">
+            <img src="assets\testimony 2.jpg" alt="tattoo client" />
+            <div>
+              <p>
+                Got my third piece done here and it's easily my favorite. Clean space,
+                chill atmosphere, and the shading work was insane.
+              </p>
+              <div class="client__details">
+                  <h4>Jess Martinez</h4>
+                  <h5>Tattoo Enthusiast</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="client__card">
+            <img src="assets\testimony 3.png" alt="tattoo client" />
+            <div>
+              <p>
+                I wanted a custom sleeve and the artist worked with me on every detail.
+                The results were even better than I imagined. 100% coming back!
+              </p>
+              <div class="client__details">
+                  <h4>Chris Delgado</h4>
+                  <h5>Returning Client</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section__container subscribe__container" >
+  <div class="subscribe__content">
+    <h2 class="section__header">Join our Newsletter</h2>
+    <p class="section__description">  Don’t miss out on flash sales, limited-time designs, and early booking slots with our top artists.
+  </p>
+    <form action="/">
+      <input type="text" placeholder="ENTER EMAIL ADDRESS">
+      <button class="btn">SUBSCRIBE</button>
+    </form>
+  </div>
+
+</section>
+
+
+
+<footer>
+  <div class="footer__container">
+    <div class="footer__col">
+      <h3>Ink Sanctuary</h3>
+      <a href="#"><h4>Custom Tattoos</h4></a>
+      <a href="#"><h4>Piercing Services</h4></a>
+      <a href="#"><h4>Flash Designs</h4></a>
+      <a href="#"><h4>Aftercare Kits</h4></a>
+      <a href="#"><h4>Gift Certificates</h4></a>
+    </div>
+
+    <div class="footer__col">
+      <h3>Contact Us</h3>
+      <a href="https://maps.google.com/?q=123+Skull+Lane,+Manila" target="_blank"><h4>📍 123 Skull Lane, Manila</h4></a>
+      <a href="tel:+6325554653"><h4>📞 (02) 555-INKD</h4></a>
+      <a href="mailto:ink@sanctuarytattoos.ph"><h4>✉️ ink@sanctuarytattoos.ph</h4></a>
+      <a href="#"><h4>Open: Mon–Sat 11AM–9PM</h4></a>
+      <a href="#"><h4>Sun: By Appointment</h4></a>
+    </div>
+
+    <div class="footer__col">
+      <h3>Quick Links</h3>
+      <a href="#"><h4>Book Appointment</h4></a>
+      <a href="#"><h4>Meet Our Artists</h4></a>
+      <a href="#"><h4>Gallery</h4></a>
+      <a href="#"><h4>FAQs</h4></a>
+      <a href="#"><h4>Terms & Policies</h4></a>
+    </div>
+
+    <div class="footer__col">
+      <h3>Follow Us</h3>
+      <a href="#"><h4>📸 Instagram</h4></a>
+      <a href="#"><h4>📘 Facebook</h4></a>
+      <a href="#"><h4>🎥 TikTok</h4></a>
+      <a href="#"><h4>🖤 Pinterest</h4></a>
+      <a href="#"><h4>#InkSanctuary</h4></a>
+    </div>
+
+    <div class="footer__bar">
+      <img src="assets/Tattoo logo.png" alt="">
+      <div class="logo">Real <br>Ink</div>
+      <p>&copy; 2025 Real Ink Tattoo Studio. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+    <script type="module" src="main.js"></script>
+
+</body>
+</html>

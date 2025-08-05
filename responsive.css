@@ -1,0 +1,181 @@
+@media (width < 540px){}
+@media (width > 768px){
+    nav{
+        position: absolute;
+        padding: 1rem 2rem;
+        /* max-width: var(--max-width); */
+        margin-inline: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        background-color: rgba(0, 0, 0, 0.429);
+        
+    }
+
+    .nav__header {
+        flex: 1;
+        padding: 0;
+        background: none;
+    }
+
+    .nav__menu__btn {
+        display: none;
+    }
+
+    .nav__links {
+        position: static;
+        width: fit-content;
+        flex-direction: row;
+        padding: 0;
+        background-color: transparent;
+        gap: 2rem;
+    }
+
+    .nav__links a{
+        color:var(--white) ;
+    }
+    
+    .nav__btns {
+        flex: 1;
+        display: flex;
+        gap: 1rem;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+    .nav__btns .btn {
+        white-space: nowrap;
+    }
+
+    header {
+        padding-top: 5rem;
+        padding-inline:1rem ;
+        grid-template-columns: 
+        minmax(0, 1fr),
+        minmax(0, var(--max-width) / 2),
+        minmax(0, var(--max-width) / 2),
+        minmax(0, 1fr)
+        ;
+        align-content: center;
+    }
+
+    .header__content {
+        text-align: right;
+        grid-area: 1/2/2/3;
+        /* background-color: red; */
+        padding-block: 5rem 1rem;
+    }
+
+    .header__content h1 {
+        font-size: 5.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .header__image {
+        grid-column: 3/5;
+        /* scale: 1.3; */
+        transform: translate(1%,-11%);
+        /* change value if logo is changed */
+    }
+
+    .header__content h1 {
+        /* color: red   ; */
+        max-width: 6ch;
+    }
+
+    /* PRODUCTS SECTION STYLING */
+
+    .products__container {
+        margin-bottom: 10rem;
+    }
+
+    .products__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* ARTIST SECTION STYLING */
+
+    .artist__grid {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        justify-content: center;
+    }
+
+    .artist__content {
+        margin-bottom: 10rem;
+    }
+
+    .artist__content :is(.section__header, .section__description) {
+        text-align: right;
+        max-width: 500px;
+        margin-inline-start: auto;
+    }
+
+    
+
+
+
+
+    .footer__container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+
+}
+@media (width > 1024px){
+    .nav__links {
+        gap: 6rem;
+    }
+
+    /* products */
+
+    .products__container .products__grid  {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6rem 2rem;
+    }
+
+    .products__container .section__header {
+        text-align: left;
+    }
+
+    /* artists */
+
+    .artist__container .artist__hero__image img{
+        max-width: 400px;
+    }
+
+    .artist__container :is(.section__header, .section__description ){
+        max-width: 900px;
+        text-align: left;
+        margin-bottom: 5rem;
+    }
+
+    .artist__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+
+    .footer__container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .footer__bar {
+        grid-area: 2/ 2/-1 /-1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: .2rem;
+        margin-left: 0;
+    }
+
+    .footer__bar img {
+        margin-inline: 1rem;
+    }
+
+    .footer__bar .logo {
+        margin-bottom: 0;
+    }
+    
+}
+

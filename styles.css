@@ -1,0 +1,344 @@
+
+
+:root {
+  --bg-dark: #111111;       /* Deep black background */
+  --bg-smoke: #323232;      /* Smoky layer or section background */
+  /* --btn-color-light-hover: #ffa7c3; */
+  /* --btn-color-light: #f41b60; */
+  --white: #ffffff;
+  max-width: 1400px;
+}
+
+@font-face {
+    font-family: "Metal";
+    src: url("assets/DarteroDemoRegular.ttf");
+}
+
+@font-face {
+    font-family: "Droga";
+    src: url("assets/The Droga.otf");
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Helvetica","sans-serif";
+    background-color: #121212;
+    color: var(--white);
+}
+
+html, body  {
+    scroll-behavior: smooth;
+}
+
+img {
+    width: 100%;
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.btn {
+    padding: 0.5rem;
+    border: none;outline: none;
+    border-radius: 5px;
+    /* color: var(--btn-color-light); */
+    color: var(--white);
+    background-color: var(--bg-dark);
+    transition: 0.5s;
+}
+
+.btn:hover {
+    /* color: var(--btn-color-light-hover); */
+    color: var(--white);
+    background-color: var(--bg-smoke);
+}
+
+.section__container {
+    padding: 5rem 1rem;
+    margin: auto;
+    max-width: var(--max-width);
+}
+
+.section__header {
+    font-size: 3.5rem;
+    font-weight: 700;
+    /* color: var(--white); */
+    text-align: center;
+    line-height: 3rem;
+}
+
+.section__description {
+    /*  */
+}
+
+/* NAV SECTION STYLING */
+
+nav {
+    position: fixed;
+    isolation: isolate;
+    width: 100%;
+    z-index: 9;
+}
+
+.nav__header {
+    /* position: absolute; */
+    padding: .8rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to right, #000000, #706c6c, #f2f2f2);
+}
+
+.nav__logo .logo {
+    font-size: 1.75rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--white);
+    line-height: 1rem;
+
+    font-family: "Droga","Helvetica", sans-serif;
+    letter-spacing: 4px;
+
+      text-shadow: -2px 2px 1px rgb(0, 0, 0), 
+    2px -2px 1px rgb(0, 0, 0),
+     -2px -2px 1px rgb(0, 0, 0),
+        2px 2px 1px rgb(0, 0, 0)
+    ;
+}
+
+.nav__menu__btn {
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    color: black;
+}
+
+.nav__links {
+    width: 100%;
+    position: absolute;
+    /* bottom:0; */
+    right: -50%;
+    max-width: 50vw;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 4rem;
+    background-color: var(--bg-smoke);
+    z-index: -1;
+    transition: transform 0.5s ease-in-out;
+    border-radius: 10px;
+}
+
+.nav__links.open {
+    transform: translateX(-100%);
+}
+
+.nav__links a{
+    color: var(--white);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.nav__links a:hover {
+          text-shadow: -2px 2px 5px rgb(255, 255, 255), 
+    2px -2px 5px rgb(255, 255, 255),
+     -2px -2px 5px rgb(255, 255, 255),
+        2px 2px 5px rgb(255, 255, 255)
+}
+
+.nav__btns {
+    display: none;
+}
+
+/* HEADER SECTION STYLING */
+
+header {
+    display: grid;
+    padding-block: 5rem;
+    min-height: 100vh;
+    min-width: 98vw;
+  position: relative;
+  min-height: 100vh;
+  background-image: url("assets/your-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0); /* transparent initially */
+  transition: background-color 0.4s ease;
+  z-index: 0;
+}
+
+header.scrolled::before {
+  background-color: rgba(0, 0, 0, 0.5); /* semi-dark overlay */
+  z-index: 1;
+  
+}
+
+
+.header__content {
+  position: relative;
+  z-index: 2;
+}
+
+.header__image {
+    position: relative;
+    isolation: isolate;
+    z-index: 2;
+}
+
+.header__image::before {
+    position: absolute;
+    left: 0;
+    bottom: 1rem;
+    content: "";
+    width: 100%;
+    aspect-ratio: 3/2;
+    z-index: -1;
+    background-color: black;
+    border-radius: 100%;
+}
+
+.header__image img {
+    max-height: 100%;
+}
+
+.header__content h1 {
+    font-size: 7.5rem;
+    font-weight: 700;
+    line-height: 6.5rem;
+    color: rgb(0, 0, 0);
+    text-shadow: -2px 2px 1px rgb(255, 255, 255), 
+    2px -2px 1px rgb(255, 255, 255),
+     -2px -2px 1px rgb(255, 255, 255),
+        2px 2px 1px rgb(255, 255, 255)
+    ;
+    margin-bottom: 5rem;
+
+    font-family: "Metal","Helvetica", sans-serif;
+
+}
+
+.header__content h1.scrolled {
+    text-shadow: 5px 5px 10px rgb(255, 255, 255, 1),
+     5px 5px 10px rgb(255, 255, 255),
+     5px 5px 10px rgb(255, 255, 255),
+     5px 5px 10px rgb(255, 255, 255),
+     5px 5px 0 rgb(255, 255, 255),
+     6px 6px 0 rgb(255, 255, 255),
+     7px 7px 0 rgb(255, 255, 255),
+     8px 8px 0 rgb(255, 255, 255),
+     9px 9px 0 rgb(255, 255, 255),
+     9.5px 9.5px 0 rgb(170, 255, 24),
+     10px 10px 0 rgb(60, 255, 0),
+     15px 15px 0 rgb(30, 255, 0);
+    transition: 1s;
+}
+
+.header__btn .btn {
+    font-size: 1.25rem;
+    font-weight: 600;
+    border: 5px solid white;
+}
+
+.header__btn .btn:hover {
+    box-shadow: 5px 5px 1px rgb(255, 255, 255);
+}
+
+
+
+/* FOOTER SECTION STYLING */
+
+footer {
+    background-color: black;
+    padding-inline:1rem;
+    padding-block: 7rem 5rem;
+
+}
+
+.footer__container {
+    display: grid;
+    gap: 2rem 4rem;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.footer__col {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: .5rem;
+}
+
+.footer__col :is(h3, h4) {
+    color: var(--white);
+}
+
+.footer__col h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-decoration: underline;
+}
+
+.footer__col h4 {
+    font-size: .6rem;
+    font-weight: 500;
+}
+
+.footer__bar {
+    padding-block: 2rem;
+    grid-column: 1 / -1 ;
+}
+
+.footer__bar :is(p, .logo) {
+    color: var(--white);
+    text-align: center;
+}
+
+.footer__bar .logo {
+    font-size: 1.75rem;
+    font-weight: 600;
+    text-align: center;
+    color: var(--white);
+    line-height: 1rem;
+
+    font-family: "Droga","Helvetica", sans-serif;
+    letter-spacing: 4px;
+
+      text-shadow: -2px 2px 1px rgb(0, 0, 0), 
+    2px -2px 1px rgb(0, 0, 0),
+     -2px -2px 1px rgb(0, 0, 0),
+        2px 2px 1px rgb(0, 0, 0)
+    ;
+
+    margin-bottom: 2rem;
+}
+
+.footer__bar img {
+    width: 100px;
+    aspect-ratio: 1;
+    margin-inline: auto;
+}
+
+

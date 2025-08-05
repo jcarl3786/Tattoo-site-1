@@ -1,0 +1,347 @@
+
+.products__container {
+  margin-block: 6rem;
+  padding-inline: 2rem ;
+}
+
+.products__container .section__header {
+  margin-bottom: 3rem;
+  /* text-align: left; */
+}
+
+.products__grid {
+    display: grid;
+    overflow: hidden;
+    padding-block:5rem 0 ;
+    gap: 2rem;
+}
+
+.product__item {
+    position: relative;
+    isolation: isolate;
+    /*  */
+    background-color: rgb(97, 97, 97);
+}
+
+.product__item img {
+  height: 300px;
+}
+
+/* .product__item::before {
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    background-color: #706c6c;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+} */
+
+.product__item img {
+    margin-bottom: 1rem;
+    /*  */
+}
+
+.product__item .showcase {
+    position: absolute;
+    right: 5px;
+    bottom: calc(50% - 3.5rem);
+    padding: 1rem;
+    background-color: black;
+    color: var(--white);
+    border: 1px solid var(--white);
+}
+
+.product__item .showcase:hover {
+    background-color: rgb(24, 24, 24);
+    box-shadow: 0 0 0 rgba(0,0,0,0.5);
+}
+
+.product__item h4 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.product__item p {
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* ARTISTS SECTION STYLING */
+
+.artist__container {
+  margin-bottom: 7rem;
+}
+
+.artist__content {
+  margin-bottom: 9rem;
+}
+
+.artist__container .section__header {
+    text-align: center;
+    text-shadow: 2px 2px 1px black,
+    2px 2px 1px black,
+    2px 2px 1px black,
+    2px -2px 1px black,
+    2px -2px 1px black
+    ;
+}
+
+.artist__container .section__description {
+    text-align: center;
+    margin-block: 1rem 2rem;
+      text-shadow: 2px 2px 1px black,
+    2px 2px 1px black,
+    2px 2px 1px black,
+    2px -2px 1px black,
+    2px -2px 1px black
+    ;
+}
+
+.artist__grid {
+  /* margin-top: 4rem; */
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  gap: 15rem 1rem;
+}
+
+.artist__card {
+  max-width: 300px;
+  margin-inline: auto;
+  position: relative;
+}
+
+.artist__name {
+  position: absolute;
+  top: -20%;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    width: 10ch;
+    /* white-space: nowrap; */
+    text-align: center;
+    /* background-color: white;
+    color: black; */
+    z-index: 2;
+}
+
+.artist__hero__image{
+    position: relative;
+    background-color: black;
+    z-index: -1;
+}
+
+.artist__hero__image img {
+    max-width: 300px;
+    position: absolute;
+    transform: translate(15%, -50%);
+}
+
+.artist__image {
+  margin-bottom: 1rem;
+  position: relative;
+  isolation: isolate;
+  border-radius: 10rem;
+  overflow: hidden;
+}
+
+.artist__image img {
+  max-width: 300px;
+  height: 300px;
+  margin-inline: auto;
+}
+
+.artist__link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: grid;
+  place-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: 0.3s;
+  z-index: 1;
+}
+
+.artist__card:hover .artist__link {
+  opacity: 1;
+}
+
+.artist__link a {
+  padding: 6px 14px;
+  font-size: 2rem;
+  color: var(--text-dark);
+  background-color: var(--secondary-color);
+  border-radius: 100%;
+}
+
+.artist__card h4 {
+    padding: 1rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: black;
+  text-align: center;
+  /* width: 100%; */
+  background-color: white;
+  border-radius: 5px;
+}
+
+/* CLIENT SECTION */
+
+
+
+.client__container {
+    margin-top: 0;
+    padding-block: 0 15rem;
+
+    background-color: white;
+}
+
+.client__content {
+  padding: 4rem 1rem;
+  background-color: var(--extra-light);
+  border-radius: 1rem;
+}
+
+.client__content :is(.section__header, .section__description) {
+  max-width: 550px;
+  margin-inline: auto;
+  text-align: center;
+  color: black;
+}
+
+.client__content .section__header {
+    color: black;
+    margin-bottom: 1rem;
+}
+
+.swiper {
+  margin-top: 4rem;
+  width: 100%;
+}
+
+.client__card {
+  display: grid;
+  gap: 2rem;
+  max-width: 750px;
+  margin-inline: auto;
+  width: 100%;
+  text-align: center;
+}
+
+.client__card img {
+  max-width: 600px;
+  /*  */
+  margin-inline: auto;
+}
+
+
+
+.client__card p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  transform: translate(-50%, -50%);
+  padding: 1rem;
+  background-color: #0000009e;
+  /*  */
+  margin-bottom: 2rem;
+  font-size: .9rem;
+  color: var(--text-light);
+  font-style: italic;
+
+}
+
+.client__details{
+    background-color: rgb(0, 0, 0);
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.client__card h4 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  /* color: var(--text-dark); */
+  color: white;
+}
+
+.client__card h5 {
+    font-size: 1rem;
+    font-weight: 500;
+    /* color: var(--text-light); */
+    color: white;
+}
+ 
+
+/* SUBSCRIBE SECTION STYLING */
+
+.subscribe__container {
+  position: relative;
+  isolation: isolate;
+  height: 0;
+  background-color: black;
+}
+
+.subscribe__content {
+  position: absolute;
+  top: -90%;
+  left: 50%;
+  /* left: 1.5%; */
+  height: 310px;
+  min-width: 90vw;
+  transform: translateX(-50%);
+  margin-inline:auto ;
+  background-color: rgb(79, 79, 79);
+  padding-block: 2rem;
+  padding-inline:1rem ;
+  border-radius: 10px;
+
+}
+
+.subscribe__content .section__header {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.subscribe__content .section__description {
+  max-width:600px ;
+  text-align: center;
+  /* color: red; */
+  margin-inline:auto ;
+  margin-bottom: 1rem;
+}
+
+.subscribe__container form {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.subscribe__content form input {
+  padding: calc(1rem - 5px);
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+  max-width: 400px;
+  width: 100%;
+  background-color: transparent;
+  outline: none;
+  border-radius: 10px;
+}
+
+.subscribe__content form input::placeholder {
+  color: rgb(130, 130, 130);
+  /* color: red; */
+  opacity: 0.7; /* Optional: make placeholder slightly dimmer */
+}
