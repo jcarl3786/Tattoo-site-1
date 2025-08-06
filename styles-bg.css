@@ -6,3 +6,29 @@ header {
     background-attachment: fixed;
     filter: brightness(1);
 }
+
+@keyframes glowBuildUp {
+  0% {
+    text-shadow: none;
+  }
+  80% {
+    text-shadow: 
+      5px 5px 10px rgba(255, 255, 255, 0.5),
+      9px 9px 0 rgb(255, 255, 255);
+  }
+  100% {
+    text-shadow: 
+      5px 5px 10px rgb(255, 255, 255, 1),
+      5px 5px 10px rgb(255, 255, 255),
+      5px 5px 10px rgb(255, 255, 255),
+      5px 5px 10px rgb(255, 255, 255),
+      5px 5px 0 rgb(255, 255, 255),
+      6px 6px 0 rgb(255, 255, 255),
+      7px 7px 0 rgb(255, 255, 255),
+      8px 8px 0 rgb(255, 255, 255),
+      9px 9px 0 rgb(255, 255, 255),
+      9.5px 9.5px 0 rgb(170, 255, 24),
+      10px 10px 0 rgb(60, 255, 0),
+      15px 15px 0 rgb(30, 255, 0);
+  }
+}

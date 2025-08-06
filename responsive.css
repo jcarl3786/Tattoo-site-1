@@ -26,6 +26,7 @@
     .nav__links {
         position: static;
         width: fit-content;
+        margin-right: 5rem;
         flex-direction: row;
         padding: 0;
         background-color: transparent;
@@ -75,13 +76,14 @@
     .header__image {
         grid-column: 3/5;
         /* scale: 1.3; */
-        transform: translate(1%,-11%);
+        transform: translate(-20%,-0%);
         /* change value if logo is changed */
     }
 
     .header__content h1 {
         /* color: red   ; */
         max-width: 6ch;
+        font-size: 7rem;
     }
 
     /* PRODUCTS SECTION STYLING */
@@ -112,7 +114,18 @@
         margin-inline-start: auto;
     }
 
-    
+    /* subscribe */
+
+    .subscribe__content .section__description {
+        padding-block: 1rem;
+        max-width: 400px;
+        margin-bottom: 1rem;
+    }
+
+    .subscribe__content form {
+        flex-direction: row;
+        gap: 2rem;
+    }
 
 
 
@@ -166,11 +179,16 @@
         align-items: center;
         justify-content: center;
         gap: .2rem;
-        margin-left: 0;
+        /* margin-left: 0; */
+    }
+
+    .footer__bar .footer__image {
+        margin-left: 0rem;
+        margin-right: 1rem;
     }
 
     .footer__bar img {
-        margin-inline: 1rem;
+        /* margin-inline: 1rem; */
     }
 
     .footer__bar .logo {
